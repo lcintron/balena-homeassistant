@@ -1,5 +1,5 @@
 #HA
-FROM homeassistant/home-assistant:2026.11
+FROM homeassistant/home-assistant:2026.12.2
 
 COPY start.sh /tmp/start.sh
 
